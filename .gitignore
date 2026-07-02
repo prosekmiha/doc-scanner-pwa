@@ -1,0 +1,22 @@
+# Odvisnosti
+/node_modules
+
+# Build izhodi
+/dist
+/.angular/cache
+/out-tsc
+
+# Vercel
+/.vercel
+
+# IDE / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logi
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
